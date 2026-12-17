@@ -19,6 +19,15 @@ I wrote and maintained the adapters that report TVL, volume and fees to DefiLlam
 - [Merged pull requests in DefiLlama-Adapters](https://github.com/DefiLlama/DefiLlama-Adapters/pulls?q=is%3Apr+author%3AKrugo-D+is%3Amerged)
 - [Merged pull requests in dimension-adapters](https://github.com/DefiLlama/dimension-adapters/pulls?q=is%3Apr+author%3AKrugo-D+is%3Amerged)
 
+### Side projects
+
+Prototypes I built on my own, mostly in a few days or weeks each.
+
+- [Probly](https://github.com/Krugo-D/probly). A prediction market index that combines live odds from Kalshi, Polymarket and Manifold in one searchable format.
+- [Pathfinder](https://github.com/Krugo-D/pathfinder). A router that sends each AI request to the cheapest model that can handle it, with a [dashboard](https://github.com/Krugo-D/pathfinder-fe) for usage and cost.
+- [Vector Autopsy](https://github.com/Krugo-D/vector-autopsy). Tracks the gap between how AI models rate themselves and how they score on benchmarks.
+- [SnoutCloud](https://github.com/Krugo-D/snoutclout). A booking system for dog hotels where every hotel gets its own branded page, pricing rules and isolated data.
+
 ### Contact
 
 [LinkedIn](https://www.linkedin.com/in/lennard-mulder-0aa412144/)
